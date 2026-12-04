@@ -363,9 +363,25 @@ register_loadpage_visibility_observers <- function(input, output, session, app_t
         updateRadioButtons(session, NAMESPACE_LOADPAGE$filetype,
                            choices = LOADPAGE_METABOLOMICS_FILETYPE_CHOICES,
                            selected = "mzmine")
+      } else if (app_template() == TEMPLATES$protein_turnover) {
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$bio,
+                           choices = LOADPAGE_BIO_CHOICES["Protein"],
+                           selected = "Protein")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$dda_dia,
+                           choices = LOADPAGE_DDA_DIA_CHOICES["Label-Free"],
+                           selected = "LType")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$filetype,
+                           choices = LOADPAGE_TURNOVER_FILETYPE_CHOICES,
+                           selected = "msstats")
       } else {
+        # restore all choices in case user switches from metabolomics or turnover
+        # to other
         updateRadioButtons(session, NAMESPACE_LOADPAGE$filetype,
                            choices = LOADPAGE_FILETYPE_CHOICES, selected = character(0))
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$bio,
+                           choices = LOADPAGE_BIO_CHOICES, selected = "Protein")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$dda_dia,
+                           choices = LOADPAGE_DDA_DIA_CHOICES, selected = "LType")
       }
     })
   }

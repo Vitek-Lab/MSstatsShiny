@@ -117,6 +117,15 @@ NAMESPACE_LOADPAGE = list(
   main_selection_divider = "main_selection_divider"
 )
 
+# Choices for Biological question
+LOADPAGE_BIO_CHOICES = c("Protein" = "Protein",
+                         "Peptide" = "Peptide",
+                         "PTM" = "PTM")
+
+# Choices for Label type
+LOADPAGE_DDA_DIA_CHOICES = c("Label-Free" = "LType",
+                             "TMT" = "TMT")
+
 # File-type choices for the loadpage converter radio.
 LOADPAGE_FILETYPE_CHOICES = c("Example dataset" = "sample",
                               "MSstats Format" = "msstats",
@@ -132,6 +141,12 @@ LOADPAGE_FILETYPE_CHOICES = c("Example dataset" = "sample",
 # its test share one source of truth.
 LOADPAGE_METABOLOMICS_FILETYPE_CHOICES = c("MZmine" = "mzmine",
                                            "MSstats Format" = "msstats")
+
+# Filetype choices for protein turnover template
+# Currently only MSstats, Spectronaut and DIANN are supported
+LOADPAGE_TURNOVER_FILETYPE_CHOICES = c("MSstats Format" = "msstats",
+                                       "Spectronaut" = "spec",
+                                       "DIANN" = "diann")
 
 NAMESPACE_QC = list(
   # Sidebar processing-option input ids

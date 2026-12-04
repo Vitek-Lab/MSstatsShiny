@@ -155,7 +155,7 @@ create_main_selection_controls <- function(ns) {
                  label = h4("Biological Question", class = "icon-wrapper",
                              icon("question-circle", lib = "font-awesome"),
                              div("Select the biological question of interest.", class = "icon-tooltip")),
-                 c("Protein"="Protein", "Peptide"="Peptide","PTM"="PTM")
+                 choices = LOADPAGE_BIO_CHOICES
     ),
     
     # Label Type
@@ -163,7 +163,7 @@ create_main_selection_controls <- function(ns) {
                  label = h4("Label Type", class = "icon-wrapper",
                              icon("question-circle", lib = "font-awesome"),
                              div("Label-free will process all label-free acquisitions including DDA/DIA/SRM/PRM.", class = "icon-tooltip")),
-                 c("Label-Free"="LType", "TMT"="TMT")
+                 choices = LOADPAGE_DDA_DIA_CHOICES
     ),
     
     # File Type
