@@ -733,7 +733,9 @@ register_loadpage_converter_ui <- function(input, output, session,
 
     ui_elements <- tagList()
 
-    if (!is_web_server) {
+    is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
+
+    if (!is_web_server && !is_turnover) {
       ui_elements <- tagList(ui_elements, create_spectronaut_mode_selector(session$ns, isTRUE(input$big_file_spec)))
 
       if (isTRUE(input$big_file_spec)) {
@@ -742,6 +744,11 @@ register_loadpage_converter_ui <- function(input, output, session,
         ui_elements <- tagList(ui_elements, create_spectronaut_standard_ui(session$ns))
       }
     } else {
+      # Turnover: mount the checkbox hidden and unchecked to clear a stale TRUE
+      if (!is_web_server) {
+        ui_elements <- tagList(ui_elements,
+                               shinyjs::hidden(create_spectronaut_mode_selector(session$ns, FALSE)))
+      }
       ui_elements <- tagList(ui_elements, create_spectronaut_standard_ui(session$ns))
     }
 
@@ -806,7 +813,9 @@ register_loadpage_converter_ui <- function(input, output, session,
 
     ui_elements <- tagList()
 
-    if (!is_web_server) {
+    is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
+
+    if (!is_web_server && !is_turnover) {
       ui_elements <- tagList(ui_elements, create_diann_mode_selector(session$ns, isTRUE(input$big_file_diann)))
 
       if (isTRUE(input$big_file_diann)) {
@@ -815,6 +824,11 @@ register_loadpage_converter_ui <- function(input, output, session,
         ui_elements <- tagList(ui_elements, create_diann_standard_ui(session$ns))
       }
     } else {
+      # Turnover: mount the checkbox hidden and unchecked to clear a stale TRUE
+      if (!is_web_server) {
+        ui_elements <- tagList(ui_elements,
+                               shinyjs::hidden(create_diann_mode_selector(session$ns, FALSE)))
+      }
       ui_elements <- tagList(ui_elements, create_diann_standard_ui(session$ns))
     }
 
