@@ -6,11 +6,12 @@
 #' @param input   the Shiny module's `input` object
 #' @param output  the Shiny module's `output` object
 #' @param session the Shiny module's `session`
+#' @param app_template reactive (or NULL) returning the selected template
 #' @return        named list with `get_data`, `get_annot`, `get_data_code`
 #'                (and the other single-file wrappers if the orchestrator or
 #'                any future helper needs them)
 #' @noRd
-register_loadpage_data_loaders <- function(input, output, session) {
+register_loadpage_data_loaders <- function(input, output, session, app_template = NULL) {
 
   get_annot <- eventReactive(input$proceed1, {
     getAnnot(input)
@@ -66,7 +67,7 @@ register_loadpage_data_loaders <- function(input, output, session) {
 
   get_data <- eventReactive(input$proceed1, {
     tryCatch(
-      getData(input),
+      getData(input, app_template),
       error = function(e) {
         tryCatch(remove_modal_spinner(), error = function(e2) NULL)
         showNotification(
@@ -125,7 +126,7 @@ register_loadpage_data_loaders <- function(input, output, session) {
   )
 
   get_data_code <- eventReactive(input$calculate, {
-    getDataCode(input)
+    getDataCode(input, app_template)
   })
 
   list(

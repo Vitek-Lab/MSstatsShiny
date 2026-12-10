@@ -108,7 +108,7 @@ loadpageServer <- function(id, parent_session, is_web_server = FALSE, app_templa
       local_big_diann_path = local_big_diann_path
     )
 
-    data_reactives <- register_loadpage_data_loaders(input, output, session)
+    data_reactives <- register_loadpage_data_loaders(input, output, session, app_template = app_template)
 
     register_loadpage_summary(
       input, output, session, parent_session,

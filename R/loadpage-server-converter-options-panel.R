@@ -372,7 +372,10 @@ register_loadpage_visibility_observers <- function(input, output, session, app_t
                            selected = "LType")
         updateRadioButtons(session, NAMESPACE_LOADPAGE$filetype,
                            choices = LOADPAGE_TURNOVER_FILETYPE_CHOICES,
-                           selected = "msstats")
+                           selected = "sample")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$label_free_type,
+                           choices = LOADPAGE_LABEL_FREE_TYPE_CHOICES["DIA"],
+                           selected = "DIA")
       } else {
         # restore all choices in case user switches from metabolomics or turnover
         # to other
@@ -382,6 +385,9 @@ register_loadpage_visibility_observers <- function(input, output, session, app_t
                            choices = LOADPAGE_BIO_CHOICES, selected = "Protein")
         updateRadioButtons(session, NAMESPACE_LOADPAGE$dda_dia,
                            choices = LOADPAGE_DDA_DIA_CHOICES, selected = "LType")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$label_free_type,
+                           choices = LOADPAGE_LABEL_FREE_TYPE_CHOICES,
+                           selected = character(0))
       }
     })
   }
@@ -454,9 +460,23 @@ register_loadpage_visibility_observers <- function(input, output, session, app_t
     )
   })
   observe({
+    is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
     shinyjs::toggle(
       NAMESPACE_LOADPAGE$sample_dia_description_panel,
-      condition = loadpage_show_sample_dataset_description(
+      condition = !is_turnover && loadpage_show_sample_dataset_description(
+        input[[NAMESPACE_LOADPAGE$filetype]],
+        input[[NAMESPACE_LOADPAGE$label_free_type]],
+        "DIA",
+        input[[NAMESPACE_LOADPAGE$bio]],
+        input[[NAMESPACE_LOADPAGE$dda_dia]]
+      )
+    )
+  })
+  observe({
+    is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
+    shinyjs::toggle(
+      NAMESPACE_LOADPAGE$sample_protein_turnover_dia_description_panel,
+      condition = is_turnover && loadpage_show_sample_dataset_description(
         input[[NAMESPACE_LOADPAGE$filetype]],
         input[[NAMESPACE_LOADPAGE$label_free_type]],
         "DIA",

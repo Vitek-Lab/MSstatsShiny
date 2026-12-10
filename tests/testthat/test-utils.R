@@ -536,6 +536,29 @@ test_that("Empty file type returns NULL", {
   expect_type(output,"list")
 })
 
+test_that("sample file for turnover template returns expected value", {
+  mock_input$filetype = "sample"
+  mock_input$BIO <- "Protein"
+  mock_input$DDA_DIA <- "LType"
+  mock_input$LabelFreeType <- "DIA"
+
+  output <- getData(mock_input, function() TEMPLATES$protein_turnover)
+  expect_true(all(c("H", "L") %in% output$IsotopeLabelType))
+})
+
+test_that("sample DIA file under default or no template loads the yeast dataset", {
+  mock_input$filetype = "sample"
+  mock_input$BIO <- "Protein"
+  mock_input$DDA_DIA <- "LType"
+  mock_input$LabelFreeType <- "DIA"
+
+  output <- getData(mock_input, function() TEMPLATES$default)
+  expect_false("H" %in% output$IsotopeLabelType)
+
+  output <- getData(mock_input)
+  expect_false("H" %in% output$IsotopeLabelType)
+})
+
 test_that("dda maxquant", {
   suppressWarnings({
     mock_input$BIO <- "Protein"
@@ -863,6 +886,20 @@ test_that("get data code filetype sample", {
     mock_input$DDA_DIA <- "TMT"
     output <- getDataCode(mock_input)
     expect_type(output,"character")
+
+    mock_input$BIO <- "Protein"
+    mock_input$DDA_DIA <- "LType"
+    mock_input$LabelFreeType ="DIA"
+    output <- getDataCode(mock_input, function() TEMPLATES$protein_turnover)
+    expect_type(output,"character")
+    expect_true(grepl("turnover_dataset.csv", output, fixed = TRUE))
+
+    mock_input$BIO <- "Protein"
+    mock_input$DDA_DIA <- "LType"
+    mock_input$LabelFreeType ="DIA"
+    output <- getDataCode(mock_input, function() TEMPLATES$default)
+    expect_type(output,"character")
+    expect_false(grepl("turnover_dataset.csv", output, fixed = TRUE))
   })
 })
 

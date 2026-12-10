@@ -1,0 +1,1519 @@
+ProteinName,PeptideSequence,PrecursorCharge,FragmentIon,ProductCharge,IsotopeLabelType,Condition,BioReplicate,Run,Fraction,Intensity
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,41246.390625
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,25882.232421875
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P05480,AANILVGENLVC[Carbamidomethyl (C)]K,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,30968.578125
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,31435.93359375
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+O70310,AAYSFYNVHTQTPLLDLMSDALVLAK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q7TPV4,AEPATPAEAAQSDR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,151447.203125
+Q7TPV4,AEPATPAEAAQSDR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,100469.5859375
+Q7TPV4,AEPATPAEAAQSDR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,128999.734375
+Q7TPV4,AEPATPAEAAQSDR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,94395.8125
+Q7TPV4,AEPATPAEAAQSDR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,78561.0625
+Q7TPV4,AEPATPAEAAQSDR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,121982.84375
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,248021.640625
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,17323526
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,169826.84375
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,11659616
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1140351.5
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,8924103
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1739344.125
+Q9D0M3,ALAEEVEVQDGPNDDGEMFMRPGK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,15695938
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,4267211
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,8134993
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,3790656.5
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,4916666.5
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,3943558
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEMFM[Oxidation (M)]RPGK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,7993720
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,4267211
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,8134993
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,3790656.5
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,4916666.5
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,4672097
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9D0M3,ALAEEVEVQDGPNDDGEM[Oxidation (M)]FMRPGK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,7993720
+Q7TPV4,ALDLIEVLVTK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q7TPV4,ALDLIEVLVTK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q7TPV4,ALDLIEVLVTK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q7TPV4,ALDLIEVLVTK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q7TPV4,ALDLIEVLVTK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q7TPV4,ALDLIEVLVTK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q7TPV4,ALDLIEVLVTK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q7TPV4,ALDLIEVLVTK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q7TPV4,ALDLIEVLVTK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,16205.40625
+Q7TPV4,ALDLIEVLVTK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q7TPV4,ALDLIEVLVTK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,30908.265625
+Q7TPV4,ALDLIEVLVTK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CWK8,ALSQLAEVEEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,59503.1640625
+Q9CWK8,ALSQLAEVEEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,277983.90625
+Q9CWK8,ALSQLAEVEEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,4051.49780273438
+Q9CWK8,ALSQLAEVEEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,78503.046875
+Q9CWK8,ALSQLAEVEEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,165041.765625
+Q9CWK8,ALSQLAEVEEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,58300.5546875
+Q9CWK8,ALSQLAEVEEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,92218.2265625
+Q9CWK8,ALSQLAEVEEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,24065.927734375
+Q9CWK8,ALSQLAEVEEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,37136.796875
+Q9CWK8,ALSQLAEVEEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,64616.3203125
+Q9CWK8,ALSQLAEVEEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,90305.8125
+Q9CWK8,ALSQLAEVEEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,104126.5078125
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,10485.3232421875
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,24878.8203125
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,672445.9375
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q7TPV4,ALVDILSEVPESMFQEILPK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q3TIV5,ALVISGR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,500065.09375
+Q3TIV5,ALVISGR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,284668.96875
+Q3TIV5,ALVISGR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,76834.28125
+Q3TIV5,ALVISGR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,76954.3515625
+Q3TIV5,ALVISGR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,480877.0625
+Q3TIV5,ALVISGR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,266822.28125
+Q91WS0,AMVNLQIQK,1,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1504.10534667969
+Q91WS0,AMVNLQIQK,1,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,2595425.5
+Q91WS0,AMVNLQIQK,1,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q91WS0,AMVNLQIQK,1,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1716524.5
+Q91WS0,AMVNLQIQK,1,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,969192
+Q91WS0,AMVNLQIQK,1,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1249571.75
+Q91WS0,AMVNLQIQK,1,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,799293.875
+Q91WS0,AMVNLQIQK,1,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1116706.5
+Q91WS0,AMVNLQIQK,1,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,109578.703125
+Q91WS0,AMVNLQIQK,1,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,862330.875
+Q91WS0,AMVNLQIQK,1,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,275011.84375
+Q91WS0,AMVNLQIQK,1,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,2513561.5
+Q91WS0,AMVNLQIQK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q91WS0,AMVNLQIQK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q91WS0,AMVNLQIQK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q91WS0,AMVNLQIQK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q91WS0,AMVNLQIQK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,2796112.5
+Q91WS0,AMVNLQIQK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q91WS0,AMVNLQIQK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,2645661.25
+Q91WS0,AMVNLQIQK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q91WS0,AMVNLQIQK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,281706.03125
+Q91WS0,AMVNLQIQK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q91WS0,AMVNLQIQK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,770291.5
+Q91WS0,AMVNLQIQK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q6PE15,ASLSFLNR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,640978.6875
+Q6PE15,ASLSFLNR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,309489.25
+Q6PE15,ASLSFLNR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,548375
+Q6PE15,ASLSFLNR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,535763.0625
+Q6PE15,ASLSFLNR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,794688.1875
+Q6PE15,ASLSFLNR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,239043.34375
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,50419.90625
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,131144.3125
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,171018.15625
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,75574.9453125
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,182777.46875
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,74113.1953125
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,162144.421875
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,68184.7734375
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,223611.640625
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,38400.40625
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,77031.796875
+Q6PE15,AVAVEEFC[Carbamidomethyl (C)]K,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,123215.125
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,126953
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,100510.3671875
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P07759,AVLDVAETGTEAAAATGVIGGIRK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P07759,AVLDVAETGTEAAAATGVIGGIR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,5691730
+P07759,AVLDVAETGTEAAAATGVIGGIR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,7563073.5
+P07759,AVLDVAETGTEAAAATGVIGGIR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,AVLDVAETGTEAAAATGVIGGIR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P07759,AVLDVAETGTEAAAATGVIGGIR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,6935833.5
+P07759,AVLDVAETGTEAAAATGVIGGIR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,182429.765625
+P24668,AVVMISC[Carbamidomethyl (C)]NR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,181397.40625
+P24668,AVVMISC[Carbamidomethyl (C)]NR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,84134.90625
+P24668,AVVMISC[Carbamidomethyl (C)]NR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,2404784.75
+P24668,AVVMISC[Carbamidomethyl (C)]NR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1294185.75
+P24668,AVVMISC[Carbamidomethyl (C)]NR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P24668,AVVMISC[Carbamidomethyl (C)]NR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,391910.34375
+P14094,AYGENIGYSEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,9535.046875
+P14094,AYGENIGYSEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,2677877
+P14094,AYGENIGYSEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1145.82995605469
+P14094,AYGENIGYSEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,3810208
+P14094,AYGENIGYSEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,2252332
+P14094,AYGENIGYSEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1564418.75
+P14094,AYGENIGYSEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1850634.875
+P14094,AYGENIGYSEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1371716
+P14094,AYGENIGYSEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,380349.5
+P14094,AYGENIGYSEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1261100.75
+P14094,AYGENIGYSEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,674717.1875
+P14094,AYGENIGYSEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,3461885.75
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,375332.5625
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,326862.03125
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,71409.171875
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,69890.6328125
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,120394.890625
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+O08677,DAEEAATGEC[Carbamidomethyl (C)]TATVGKR,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,113647.90625
+P05480,DAWEIPR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,128218.796875
+P05480,DAWEIPR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,53823.515625
+P05480,DAWEIPR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,82059.1875
+P05480,DAWEIPR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,35001.640625
+P05480,DAWEIPR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,93704.359375
+P05480,DAWEIPR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,63551.5
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,14810.09765625
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,11148.53515625
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,6398.94921875
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,15997.517578125
+Q3TIV5,DEELEKDTM[Oxidation (M)]DNWDEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,77595.8828125
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,115759
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P46638;P62492,DHADSNIVIM[Oxidation (M)]LVGNK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,44958.98828125
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,42645.78125
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P14094,DSAQKDDM[Oxidation (M)]IFEDC[Carbamidomethyl (C)]GNVPSEPK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,24264.57421875
+P62835,DTEDVPMILVGNK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P62835,DTEDVPMILVGNK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1037001.75
+P62835,DTEDVPMILVGNK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P62835,DTEDVPMILVGNK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,556824.3125
+P62835,DTEDVPMILVGNK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P62835,DTEDVPMILVGNK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P62835,DTEDVPMILVGNK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P62835,DTEDVPMILVGNK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P62835,DTEDVPMILVGNK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P62835,DTEDVPMILVGNK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,533377.625
+P62835,DTEDVPMILVGNK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P62835,DTEDVPMILVGNK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,526253.875
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,748348
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,325762.25
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,50746.6484375
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,42861.359375
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,222464.359375
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,375114.21875
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,131376.984375
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,120114.3828125
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,182570.046875
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,182620.515625
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,197682.71875
+Q6P1B1,EC[Carbamidomethyl (C)]FTYVLK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,54110.6796875
+Q9CWK8,EDSSSTEFVEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9CWK8,EDSSSTEFVEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,115891.4921875
+Q9CWK8,EDSSSTEFVEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9CWK8,EDSSSTEFVEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,96526.875
+Q9CWK8,EDSSSTEFVEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CWK8,EDSSSTEFVEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CWK8,EDSSSTEFVEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CWK8,EDSSSTEFVEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CWK8,EDSSSTEFVEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9CWK8,EDSSSTEFVEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,43764.140625
+Q9CWK8,EDSSSTEFVEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CWK8,EDSSSTEFVEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,78982.5
+E9Q9K5,EEIAAASTK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+E9Q9K5,EEIAAASTK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+E9Q9K5,EEIAAASTK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+E9Q9K5,EEIAAASTK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+E9Q9K5,EEIAAASTK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+E9Q9K5,EEIAAASTK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+E9Q9K5,EEIAAASTK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,985717.375
+E9Q9K5,EEIAAASTK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+E9Q9K5,EEIAAASTK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+E9Q9K5,EEIAAASTK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+E9Q9K5,EEIAAASTK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+E9Q9K5,EEIAAASTK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,37746.59765625
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,710910.25
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,703088.5
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,306458.625
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,287915.5625
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,218056.625
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,218433.25
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,269008.0625
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,629783.625
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,137431.171875
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,79504.8515625
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,551563.3125
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,254942.28125
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,238878.578125
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,64086.5703125
+P14094,EGKPC[Carbamidomethyl (C)]IIIK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,5642.90185546875
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,10462.072265625
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q80YV4,EHC[Carbamidomethyl (C)]LNEFNFPDPYSK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q8C5H8,ELAGGGSPADGGFRPSR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,191001.359375
+Q8C5H8,ELAGGGSPADGGFRPSR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,168476.71875
+Q8C5H8,ELAGGGSPADGGFRPSR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,249160.359375
+Q8C5H8,ELAGGGSPADGGFRPSR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,153319.96875
+Q8C5H8,ELAGGGSPADGGFRPSR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,95389.21875
+Q8C5H8,ELAGGGSPADGGFRPSR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,270070.5
+E9Q9K5,EMPAVHEQK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,26588.52734375
+E9Q9K5,EMPAVHEQK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,673470.75
+E9Q9K5,EMPAVHEQK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,4453515
+E9Q9K5,EMPAVHEQK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,464548.34375
+E9Q9K5,EMPAVHEQK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,147501.71875
+E9Q9K5,EMPAVHEQK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,147891.9375
+E9Q9K5,EMPAVHEQK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,22226.4921875
+E9Q9K5,EMPAVHEQK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,125887.1171875
+E9Q9K5,EMPAVHEQK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,28290.3984375
+E9Q9K5,EMPAVHEQK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,334300.3125
+E9Q9K5,EMPAVHEQK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,5057216
+E9Q9K5,EMPAVHEQK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,351097.375
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,15087.986328125
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,225724.59375
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,39887.5703125
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,24811.533203125
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1278798.625
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,704913.75
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,32651.353515625
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,16477.359375
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,39758.20703125
+E9Q9K5,EM[Oxidation (M)]PAVHEQK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,62677.25
+Q80YV4,ENGLALK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q80YV4,ENGLALK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q80YV4,ENGLALK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q80YV4,ENGLALK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q80YV4,ENGLALK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q80YV4,ENGLALK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q80YV4,ENGLALK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,34890.62890625
+Q80YV4,ENGLALK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q80YV4,ENGLALK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q80YV4,ENGLALK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q80YV4,ENGLALK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,666492.6875
+Q80YV4,ENGLALK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P62835,EQGQNLAR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,3384101.5
+P62835,EQGQNLAR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,2558598
+P62835,EQGQNLAR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,2014716.25
+P62835,EQGQNLAR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,2046833.75
+P62835,EQGQNLAR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1906354
+P62835,EQGQNLAR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,3129888.5
+Q6PER3,ERDFYFSK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6PER3,ERDFYFSK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,175475.140625
+Q6PER3,ERDFYFSK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PER3,ERDFYFSK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,151577.46875
+Q6PER3,ERDFYFSK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,ERDFYFSK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,125493.46875
+Q6PER3,ERDFYFSK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PER3,ERDFYFSK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,97778.7890625
+Q6PER3,ERDFYFSK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6PER3,ERDFYFSK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,74233.734375
+Q6PER3,ERDFYFSK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q6PER3,ERDFYFSK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,157813.234375
+Q9JJG0,EREVSEWR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JJG0,EREVSEWR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,616877
+Q9JJG0,EREVSEWR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,295794.375
+Q9JJG0,EREVSEWR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,208558.34375
+Q9JJG0,EREVSEWR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1065280.5
+Q9JJG0,EREVSEWR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,324082.5
+Q9JJG0,EREVSEWR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JJG0,EREVSEWR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,13301.7578125
+Q9JJG0,EREVSEWR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,11475.8828125
+Q9JJG0,EREVSEWR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,9025.5185546875
+Q9JJG0,EREVSEWR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9JJG0,EREVSEWR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,44640.6171875
+O08677,ERFPSLHGDC[Carbamidomethyl (C)]VALPNGDDGEC[Carbamidomethyl (C)]R,4,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1037250.625
+O08677,ERFPSLHGDC[Carbamidomethyl (C)]VALPNGDDGEC[Carbamidomethyl (C)]R,4,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,807085.3125
+O08677,ERFPSLHGDC[Carbamidomethyl (C)]VALPNGDDGEC[Carbamidomethyl (C)]R,4,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,773289.3125
+O08677,ERFPSLHGDC[Carbamidomethyl (C)]VALPNGDDGEC[Carbamidomethyl (C)]R,4,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,618541.4375
+O08677,ERFPSLHGDC[Carbamidomethyl (C)]VALPNGDDGEC[Carbamidomethyl (C)]R,4,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,202217.96875
+O08677,ERFPSLHGDC[Carbamidomethyl (C)]VALPNGDDGEC[Carbamidomethyl (C)]R,4,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,788065.75
+Q9JLJ2,EVNLAVENAK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,303080.21875
+Q9JLJ2,EVNLAVENAK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,330905.21875
+Q9JLJ2,EVNLAVENAK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,8184.671875
+Q9JLJ2,EVNLAVENAK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,93697.546875
+Q9JLJ2,EVNLAVENAK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,73614.875
+Q9JLJ2,EVNLAVENAK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,266685.5625
+Q9JLJ2,EVNLAVENAK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,52343.546875
+Q9JLJ2,EVNLAVENAK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,88158
+Q9JLJ2,EVNLAVENAK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,431277.15625
+Q9JLJ2,EVNLAVENAK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,145741.1875
+Q9JLJ2,EVNLAVENAK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,33411.75390625
+Q9JLJ2,EVNLAVENAK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,103206.53125
+Q9JLJ2,EVNLAVENAK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JLJ2,EVNLAVENAK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,39417.82421875
+Q9JLJ2,EVNLAVENAK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9JLJ2,EVNLAVENAK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,7834.05078125
+Q9JLJ2,EVNLAVENAK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9JLJ2,EVNLAVENAK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,14078.5498046875
+Q9JLJ2,EVNLAVENAK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9JLJ2,EVNLAVENAK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9JLJ2,EVNLAVENAK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9JLJ2,EVNLAVENAK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,38176.40625
+Q9JLJ2,EVNLAVENAK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9JLJ2,EVNLAVENAK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,8979.7412109375
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,137333.46875
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,81721.9375
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,68318.03125
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q6PE15,FDYSGIGSSDGNLAEC[Carbamidomethyl (C)]TVGK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,133779.8125
+P14094,FIWNSEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P14094,FIWNSEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,2792805.75
+P14094,FIWNSEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P14094,FIWNSEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,2406300
+P14094,FIWNSEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P14094,FIWNSEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1232199.25
+P14094,FIWNSEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P14094,FIWNSEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,872731.75
+P14094,FIWNSEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P14094,FIWNSEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,248420.15625
+P14094,FIWNSEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P14094,FIWNSEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,2274136.75
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,712437.75
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,255850.6875
+P07759,FSIASNYRLEEDVLPEM[Oxidation (M)]GIK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q80YV4,GADLVVIEGMGR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,64122.80859375
+Q80YV4,GADLVVIEGMGR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,174765
+Q80YV4,GADLVVIEGMGR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q80YV4,GADLVVIEGMGR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q80YV4,GADLVVIEGMGR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,77791.8828125
+Q80YV4,GADLVVIEGMGR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,43738.88671875
+E9Q9K5,GAPEVPDSGKK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+E9Q9K5,GAPEVPDSGKK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,18940.41015625
+E9Q9K5,GAPEVPDSGKK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+E9Q9K5,GAPEVPDSGKK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,30422.33984375
+E9Q9K5,GAPEVPDSGKK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+E9Q9K5,GAPEVPDSGKK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+E9Q9K5,GAPEVPDSGKK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+E9Q9K5,GAPEVPDSGKK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+E9Q9K5,GAPEVPDSGKK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+E9Q9K5,GAPEVPDSGKK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+E9Q9K5,GAPEVPDSGKK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+E9Q9K5,GAPEVPDSGKK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,75898.46875
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,70484.90625
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q8C5H8,GLASYYEISVDDGPWEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,68108.484375
+Q80YV4,GLAVLVR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,40284.27734375
+Q80YV4,GLAVLVR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,17125.98828125
+Q80YV4,GLAVLVR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,34413
+Q80YV4,GLAVLVR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,19689.62890625
+Q80YV4,GLAVLVR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,20661.00390625
+Q80YV4,GLAVLVR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,24665.544921875
+Q91WS0,GLSSNSAVR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1637962.25
+Q91WS0,GLSSNSAVR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1871860
+Q91WS0,GLSSNSAVR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,530142.5
+Q91WS0,GLSSNSAVR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,880167.6875
+Q91WS0,GLSSNSAVR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,744604.0625
+Q91WS0,GLSSNSAVR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1478226.875
+E9Q6P5,GMQEGLQR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,8812134
+E9Q6P5,GMQEGLQR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,7579093.5
+E9Q6P5,GMQEGLQR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,4061757
+E9Q6P5,GMQEGLQR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,4551829
+E9Q6P5,GMQEGLQR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,3750909.25
+E9Q6P5,GMQEGLQR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,6849436
+P05480,GSLLDFLK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,6653.6728515625
+P05480,GSLLDFLK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,133196.296875
+P05480,GSLLDFLK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,5736.482421875
+P05480,GSLLDFLK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,76947.1171875
+P05480,GSLLDFLK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05480,GSLLDFLK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05480,GSLLDFLK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,8468.318359375
+P05480,GSLLDFLK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,390062.1875
+P05480,GSLLDFLK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,35556.93359375
+P05480,GSLLDFLK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,46665.0703125
+P05480,GSLLDFLK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,43271.89453125
+P05480,GSLLDFLK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,60731.7265625
+E9Q6P5,GSSLLDR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,392554.71875
+E9Q6P5,GSSLLDR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,261912.53125
+E9Q6P5,GSSLLDR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,176353.71875
+E9Q6P5,GSSLLDR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,134195.890625
+E9Q6P5,GSSLLDR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,245836.703125
+E9Q6P5,GSSLLDR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,216267.40625
+Q8C5H8,GSSYSGLLER,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,143887.6875
+Q8C5H8,GSSYSGLLER,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,332094.71875
+Q8C5H8,GSSYSGLLER,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,139587.21875
+Q8C5H8,GSSYSGLLER,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,213967.515625
+Q8C5H8,GSSYSGLLER,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,131871.53125
+Q8C5H8,GSSYSGLLER,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,216842.34375
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,595427.125
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,647861.4375
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,554581.8125
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CQX8,GSTSPDLLM[Oxidation (M)]HQGPPDTAEIIK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,648797.75
+Q9JJG0,GSWESQQENAPPTK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,53887.8046875
+Q9JJG0,GSWESQQENAPPTK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,55090.5546875
+Q9JJG0,GSWESQQENAPPTK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,13782.638671875
+Q9JJG0,GSWESQQENAPPTK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,38840.3671875
+Q9JJG0,GSWESQQENAPPTK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,47334.69921875
+Q9JJG0,GSWESQQENAPPTK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,18777.04296875
+Q9JJG0,GSWESQQENAPPTK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,42106.9609375
+Q9JJG0,GSWESQQENAPPTK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,14752.34765625
+Q9JJG0,GSWESQQENAPPTK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,23429.828125
+Q9JJG0,GSWESQQENAPPTK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,13024.240234375
+Q9JJG0,GSWESQQENAPPTK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,22311.6796875
+Q9JJG0,GSWESQQENAPPTK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,19502.1328125
+Q9JJG0,GTYTFDIDK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JJG0,GTYTFDIDK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JJG0,GTYTFDIDK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9JJG0,GTYTFDIDK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,414064.59375
+Q9JJG0,GTYTFDIDK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9JJG0,GTYTFDIDK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9JJG0,GTYTFDIDK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9JJG0,GTYTFDIDK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9JJG0,GTYTFDIDK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9JJG0,GTYTFDIDK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9JJG0,GTYTFDIDK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9JJG0,GTYTFDIDK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P24668,GVGDDQLGEESEERDDHLLPM,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,143739.9375
+P24668,GVGDDQLGEESEERDDHLLPM,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,91033.921875
+P24668,GVGDDQLGEESEERDDHLLPM,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P24668,GVGDDQLGEESEERDDHLLPM,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P24668,GVGDDQLGEESEERDDHLLPM,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,77775.2734375
+P24668,GVGDDQLGEESEERDDHLLPM,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,95682.7734375
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,177117.984375
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,172621.28125
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,65432.1875
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,95209.28125
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,57215.4453125
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,165193.4375
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,40588.375
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,31871
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,14248.9384765625
+P62317,HC[Carbamidomethyl (C)]NMVLENVK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,99468.1328125
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,74210.46875
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q6PER3,HDMLAWVNDSLHLNYTK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,26281.2265625
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,40895.96875
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,42494.3125
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,60002.3046875
+Q6PER3,HDM[Oxidation (M)]LAWVNDSLHLNYTK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+E9Q6P5,HLTAALDR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,806040.125
+E9Q6P5,HLTAALDR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,902895.625
+E9Q6P5,HLTAALDR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1218620.25
+E9Q6P5,HLTAALDR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,396706.9375
+E9Q6P5,HLTAALDR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,538916.625
+E9Q6P5,HLTAALDR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,583803.125
+Q91WS0,HNEETGDNVGPLIIK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,32323.009765625
+Q91WS0,HNEETGDNVGPLIIK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1867367.25
+Q91WS0,HNEETGDNVGPLIIK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,72846.375
+Q91WS0,HNEETGDNVGPLIIK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1283200.5
+Q91WS0,HNEETGDNVGPLIIK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,702149.8125
+Q91WS0,HNEETGDNVGPLIIK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1045756.375
+Q91WS0,HNEETGDNVGPLIIK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,460899.15625
+Q91WS0,HNEETGDNVGPLIIK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,669316.9375
+Q91WS0,HNEETGDNVGPLIIK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,59688.15625
+Q91WS0,HNEETGDNVGPLIIK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,540350.125
+Q91WS0,HNEETGDNVGPLIIK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,123493.6953125
+Q91WS0,HNEETGDNVGPLIIK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1591094
+Q80YV4,HQPFAYGTLTVR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,191776.625
+Q80YV4,HQPFAYGTLTVR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,212187.59375
+Q80YV4,HQPFAYGTLTVR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,64228.87890625
+Q80YV4,HQPFAYGTLTVR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,180514.1875
+Q80YV4,HQPFAYGTLTVR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q80YV4,HQPFAYGTLTVR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,208779.9375
+P24668,HTLAANFNPVSEER,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,190438.25
+P24668,HTLAANFNPVSEER,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,66907.1875
+P24668,HTLAANFNPVSEER,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,56719.2890625
+P24668,HTLAANFNPVSEER,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,65304.34765625
+P24668,HTLAANFNPVSEER,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,102953.296875
+P24668,HTLAANFNPVSEER,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,202385.15625
+P24668,HTLAANFNPVSEER,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,111280.7421875
+P24668,HTLAANFNPVSEER,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,28018.0625
+P24668,HTLAANFNPVSEER,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,292710.5
+P24668,HTLAANFNPVSEER,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,866323.875
+P24668,HTLAANFNPVSEER,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,42322.7265625
+P24668,HTLAANFNPVSEER,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,281549.875
+Q80YV4,IAAMDPIIC[Carbamidomethyl (C)]TALREDR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,66526.5859375
+Q80YV4,IAAMDPIIC[Carbamidomethyl (C)]TALREDR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,8167.01953125
+Q80YV4,IAAMDPIIC[Carbamidomethyl (C)]TALREDR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q80YV4,IAAMDPIIC[Carbamidomethyl (C)]TALREDR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q80YV4,IAAMDPIIC[Carbamidomethyl (C)]TALREDR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q80YV4,IAAMDPIIC[Carbamidomethyl (C)]TALREDR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,42924.5
+Q99KB8,IGALTHK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,11216.173828125
+Q99KB8,IGALTHK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,655605.9375
+Q99KB8,IGALTHK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,4642.43896484375
+Q99KB8,IGALTHK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,735445.9375
+Q99KB8,IGALTHK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,336962.125
+Q99KB8,IGALTHK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,345354.9375
+Q99KB8,IGALTHK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,359245.25
+Q99KB8,IGALTHK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,487433
+Q99KB8,IGALTHK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,170287.046875
+Q99KB8,IGALTHK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1121230.75
+Q99KB8,IGALTHK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,91787.9140625
+Q99KB8,IGALTHK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,467562.5625
+Q3UHD6,ILEVNGVNVEGATHK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1024300.25
+Q3UHD6,ILEVNGVNVEGATHK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,61067.90625
+Q3UHD6,ILEVNGVNVEGATHK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,196362.1875
+Q3UHD6,ILEVNGVNVEGATHK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,46034.79296875
+Q3UHD6,ILEVNGVNVEGATHK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,46288.6328125
+Q3UHD6,ILEVNGVNVEGATHK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,30157.85546875
+Q3UHD6,ILEVNGVNVEGATHK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,44772.703125
+Q3UHD6,ILEVNGVNVEGATHK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,12400.6123046875
+Q3UHD6,ILEVNGVNVEGATHK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,248048.375
+Q3UHD6,ILEVNGVNVEGATHK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,22956.900390625
+Q3UHD6,ILEVNGVNVEGATHK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,15331.30859375
+Q3UHD6,ILEVNGVNVEGATHK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,50467.11328125
+P05132,ILQAVNFPFLVK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,8688.18359375
+P05132,ILQAVNFPFLVK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,560861.4375
+P05132,ILQAVNFPFLVK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,12227.333984375
+P05132,ILQAVNFPFLVK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,98661.859375
+P05132,ILQAVNFPFLVK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05132,ILQAVNFPFLVK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05132,ILQAVNFPFLVK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05132,ILQAVNFPFLVK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05132,ILQAVNFPFLVK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,189442.859375
+P05132,ILQAVNFPFLVK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,244802.015625
+P05132,ILQAVNFPFLVK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,175347.703125
+P05132,ILQAVNFPFLVK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,317017.15625
+Q6P1B1,IQVLPYK,1,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6P1B1,IQVLPYK,1,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,43381.0390625
+Q6P1B1,IQVLPYK,1,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6P1B1,IQVLPYK,1,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,26850.89453125
+Q6P1B1,IQVLPYK,1,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6P1B1,IQVLPYK,1,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6P1B1,IQVLPYK,1,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6P1B1,IQVLPYK,1,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,7414.8701171875
+Q6P1B1,IQVLPYK,1,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6P1B1,IQVLPYK,1,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,16736.720703125
+Q6P1B1,IQVLPYK,1,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q6P1B1,IQVLPYK,1,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,23546.013671875
+P63242,IVEMSTSK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,48264.37890625
+P63242,IVEMSTSK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1889077.25
+P63242,IVEMSTSK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,32912.9609375
+P63242,IVEMSTSK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,2196283
+P63242,IVEMSTSK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,103699.234375
+P63242,IVEMSTSK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1139963.375
+P63242,IVEMSTSK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,262019
+P63242,IVEMSTSK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1525890.125
+P63242,IVEMSTSK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,155799.921875
+P63242,IVEMSTSK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1860198.375
+P63242,IVEMSTSK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,103305.109375
+P63242,IVEMSTSK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1853739.5
+P63242,IVEM[Oxidation (M)]STSK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,661985.0625
+P63242,IVEM[Oxidation (M)]STSK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,253235.421875
+P63242,IVEM[Oxidation (M)]STSK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,9023.2841796875
+P63242,IVEM[Oxidation (M)]STSK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,279726.875
+P63242,IVEM[Oxidation (M)]STSK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,209508.5
+P63242,IVEM[Oxidation (M)]STSK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,129102.0625
+P63242,IVEM[Oxidation (M)]STSK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,292788.9375
+P63242,IVEM[Oxidation (M)]STSK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,164166.765625
+P63242,IVEM[Oxidation (M)]STSK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,106151.8359375
+P63242,IVEM[Oxidation (M)]STSK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,344012.3125
+P63242,IVEM[Oxidation (M)]STSK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,37133.15625
+P63242,IVEM[Oxidation (M)]STSK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,118997.328125
+Q6PE15,IVSPDVDVILR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,170588.125
+Q6PE15,IVSPDVDVILR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,136360.59375
+Q6PE15,IVSPDVDVILR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PE15,IVSPDVDVILR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PE15,IVSPDVDVILR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,102921.3515625
+Q6PE15,IVSPDVDVILR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,148653.53125
+O08677,KATSQVVAGTK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+O08677,KATSQVVAGTK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,129231.40625
+O08677,KATSQVVAGTK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+O08677,KATSQVVAGTK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,127445.828125
+O08677,KATSQVVAGTK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+O08677,KATSQVVAGTK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+O08677,KATSQVVAGTK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+O08677,KATSQVVAGTK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+O08677,KATSQVVAGTK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+O08677,KATSQVVAGTK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+O08677,KATSQVVAGTK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+O08677,KATSQVVAGTK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P07759,KLSVSQVVHK,1,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P07759,KLSVSQVVHK,1,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,67670.2578125
+P07759,KLSVSQVVHK,1,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P07759,KLSVSQVVHK,1,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,35822.11328125
+P07759,KLSVSQVVHK,1,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,KLSVSQVVHK,1,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,KLSVSQVVHK,1,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P07759,KLSVSQVVHK,1,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P07759,KLSVSQVVHK,1,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P07759,KLSVSQVVHK,1,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P07759,KLSVSQVVHK,1,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P07759,KLSVSQVVHK,1,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P07759,KLSVSQVVHK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P07759,KLSVSQVVHK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,2771090.25
+P07759,KLSVSQVVHK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P07759,KLSVSQVVHK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,2920331.5
+P07759,KLSVSQVVHK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,2356050.25
+P07759,KLSVSQVVHK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,120693.625
+P07759,KLSVSQVVHK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1529413.5
+P07759,KLSVSQVVHK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,63612.828125
+P07759,KLSVSQVVHK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1033291.5
+P07759,KLSVSQVVHK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,383537.25
+P07759,KLSVSQVVHK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,537541
+P07759,KLSVSQVVHK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,284998.875
+P05480,LDSGGFYITSR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,174430
+P05480,LDSGGFYITSR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,142941.140625
+P05480,LDSGGFYITSR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05480,LDSGGFYITSR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05480,LDSGGFYITSR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P05480,LDSGGFYITSR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,70480.6640625
+P07759,LEEDVLPEMGIK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P07759,LEEDVLPEMGIK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P07759,LEEDVLPEMGIK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P07759,LEEDVLPEMGIK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,100985.515625
+P07759,LEEDVLPEMGIK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,LEEDVLPEMGIK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P07759,LEEDVLPEMGIK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P07759,LEEDVLPEMGIK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1256288
+P07759,LEEDVLPEMGIK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P07759,LEEDVLPEMGIK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,528784
+P07759,LEEDVLPEMGIK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P07759,LEEDVLPEMGIK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,2159777.25
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,422662
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,990687.6875
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,385167.3125
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1503480.75
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,597703
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,194198.25
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,901409
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,192401.46875
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1431015.5
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,764434.25
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,682528.5625
+P07759,LEEDVLPEM[Oxidation (M)]GIK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,228135.28125
+Q6PER3,LEHEYIHNFK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,3685991.25
+Q6PER3,LEHEYIHNFK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,439600.4375
+Q6PER3,LEHEYIHNFK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1644052.125
+Q6PER3,LEHEYIHNFK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,401469.9375
+Q6PER3,LEHEYIHNFK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,487494.90625
+Q6PER3,LEHEYIHNFK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,118649.03125
+Q6PER3,LEHEYIHNFK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,836133.625
+Q6PER3,LEHEYIHNFK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,99308.7890625
+Q6PER3,LEHEYIHNFK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,5243805.5
+Q6PER3,LEHEYIHNFK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,186225.34375
+Q6PER3,LEHEYIHNFK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,682525.25
+Q6PER3,LEHEYIHNFK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,307476.09375
+Q3TIV5,LEQDMER,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,555887.625
+Q3TIV5,LEQDMER,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,161391.78125
+Q3TIV5,LEQDMER,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,133293.59375
+Q3TIV5,LEQDMER,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,100992.390625
+Q3TIV5,LEQDMER,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,310736.25
+Q3TIV5,LEQDMER,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,128023.09375
+O70310,LGEVVNTHGPVEPDK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,5651.76953125
+O70310,LGEVVNTHGPVEPDK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,208834.328125
+O70310,LGEVVNTHGPVEPDK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+O70310,LGEVVNTHGPVEPDK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,129470.8828125
+O70310,LGEVVNTHGPVEPDK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,142213.59375
+O70310,LGEVVNTHGPVEPDK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,133725.71875
+O70310,LGEVVNTHGPVEPDK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,83408.53125
+O70310,LGEVVNTHGPVEPDK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,76426.2265625
+O70310,LGEVVNTHGPVEPDK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,42687.2265625
+O70310,LGEVVNTHGPVEPDK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,78456.03125
+O70310,LGEVVNTHGPVEPDK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,72245.78125
+O70310,LGEVVNTHGPVEPDK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,178669.21875
+P05480,LIEDNEYTAR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,137650.8125
+P05480,LIEDNEYTAR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,70409.328125
+P05480,LIEDNEYTAR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,148353.296875
+P05480,LIEDNEYTAR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,53310.1171875
+P05480,LIEDNEYTAR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,213130.609375
+P05480,LIEDNEYTAR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,106399.125
+Q7TPV4,LITGLGVGR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,68755.4453125
+Q7TPV4,LITGLGVGR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,14482.3134765625
+Q7TPV4,LITGLGVGR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,32717.796875
+Q7TPV4,LITGLGVGR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,15796.216796875
+Q7TPV4,LITGLGVGR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,21265.48828125
+Q7TPV4,LITGLGVGR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,25823.77734375
+Q3TIV5,LSEASGGLAENGER,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,27818.423828125
+Q3TIV5,LSEASGGLAENGER,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,32071.828125
+Q3TIV5,LSEASGGLAENGER,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,22469.134765625
+Q3TIV5,LSEASGGLAENGER,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,31125.78125
+Q3TIV5,LSEASGGLAENGER,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,20220.30078125
+Q3TIV5,LSEASGGLAENGER,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,37681.11328125
+Q6PER3,LSNVAPPC[Carbamidomethyl (C)]ILR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1237924.125
+Q6PER3,LSNVAPPC[Carbamidomethyl (C)]ILR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,940421.25
+Q6PER3,LSNVAPPC[Carbamidomethyl (C)]ILR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,LSNVAPPC[Carbamidomethyl (C)]ILR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PER3,LSNVAPPC[Carbamidomethyl (C)]ILR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1132166
+Q6PER3,LSNVAPPC[Carbamidomethyl (C)]ILR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1368975
+Q6PER3,LTVDGLEK,1,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6PER3,LTVDGLEK,1,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6PER3,LTVDGLEK,1,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PER3,LTVDGLEK,1,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PER3,LTVDGLEK,1,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,LTVDGLEK,1,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,LTVDGLEK,1,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,9142.82421875
+Q6PER3,LTVDGLEK,1,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PER3,LTVDGLEK,1,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6PER3,LTVDGLEK,1,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6PER3,LTVDGLEK,1,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,13387.3671875
+Q6PER3,LTVDGLEK,1,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q6PER3,LTVDGLEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6PER3,LTVDGLEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6PER3,LTVDGLEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PER3,LTVDGLEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6PER3,LTVDGLEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1741965.5
+Q6PER3,LTVDGLEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6PER3,LTVDGLEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,113064.4375
+Q6PER3,LTVDGLEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6PER3,LTVDGLEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,170432.03125
+Q6PER3,LTVDGLEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6PER3,LTVDGLEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,453547.5
+Q6PER3,LTVDGLEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+E9Q6P5,LTYVEGDYK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,895335.625
+E9Q6P5,LTYVEGDYK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,3617412.5
+E9Q6P5,LTYVEGDYK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,232927.5625
+E9Q6P5,LTYVEGDYK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1326933.25
+E9Q6P5,LTYVEGDYK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,443296.625
+E9Q6P5,LTYVEGDYK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,684318.1875
+E9Q6P5,LTYVEGDYK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,193861.296875
+E9Q6P5,LTYVEGDYK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,2574555.25
+E9Q6P5,LTYVEGDYK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,404621.96875
+E9Q6P5,LTYVEGDYK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1587283.75
+E9Q6P5,LTYVEGDYK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,380095.9375
+E9Q6P5,LTYVEGDYK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1827638.5
+O70310,LVGFISAIPANIHIYDTEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,39851.578125
+O70310,LVGFISAIPANIHIYDTEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,25204.33203125
+O70310,LVGFISAIPANIHIYDTEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+O70310,LVGFISAIPANIHIYDTEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,27959.28515625
+Q3UHD6,LYVQNYTSAVPGTC[Carbamidomethyl (C)]LTIR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q3UHD6,LYVQNYTSAVPGTC[Carbamidomethyl (C)]LTIR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,26490.8828125
+Q3UHD6,LYVQNYTSAVPGTC[Carbamidomethyl (C)]LTIR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q3UHD6,LYVQNYTSAVPGTC[Carbamidomethyl (C)]LTIR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q3UHD6,LYVQNYTSAVPGTC[Carbamidomethyl (C)]LTIR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,82618.8046875
+Q3UHD6,LYVQNYTSAVPGTC[Carbamidomethyl (C)]LTIR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,16184.0859375
+P29391,MGNHLTNLR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,179958.3125
+P29391,MGNHLTNLR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,187037.484375
+P29391,MGNHLTNLR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,156719.765625
+P29391,MGNHLTNLR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,157324.375
+P29391,MGNHLTNLR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,107474.15625
+P29391,MGNHLTNLR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,97389.765625
+Q9JLJ2,MGPLINAPHLER,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,326587.8125
+Q9JLJ2,MGPLINAPHLER,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,191494
+Q9JLJ2,MGPLINAPHLER,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,164918.0625
+Q9JLJ2,MGPLINAPHLER,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,194707.3125
+Q9JLJ2,MGPLINAPHLER,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,311368.75
+Q9JLJ2,MGPLINAPHLER,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,227320.046875
+Q9CWK8,MNESDAWFEEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,3.67548370361328
+Q9CWK8,MNESDAWFEEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,84921.5703125
+Q9CWK8,MNESDAWFEEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,6687.8115234375
+Q9CWK8,MNESDAWFEEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,40145.34375
+Q9CWK8,MNESDAWFEEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,50986.28125
+Q9CWK8,MNESDAWFEEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,25164.96484375
+Q9CWK8,MNESDAWFEEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,48995.984375
+Q9CWK8,MNESDAWFEEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,28150.6953125
+Q9CWK8,MNESDAWFEEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,8477.65625
+Q9CWK8,MNESDAWFEEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,28723.43359375
+Q9CWK8,MNESDAWFEEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,25311.673828125
+Q9CWK8,MNESDAWFEEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,48283.1953125
+O70310,MTSLPAER,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,173822.03125
+O70310,MTSLPAER,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,89211.0234375
+O70310,MTSLPAER,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,243331.25
+O70310,MTSLPAER,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,215324.96875
+O70310,MTSLPAER,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,14138.392578125
+O70310,MTSLPAER,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,219136.90625
+P29391,M[Oxidation (M)]GNHLTNLR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P29391,M[Oxidation (M)]GNHLTNLR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,49203.33984375
+P29391,M[Oxidation (M)]GNHLTNLR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P29391,M[Oxidation (M)]GNHLTNLR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,608497.125
+P29391,M[Oxidation (M)]GNHLTNLR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,119783.2578125
+P29391,M[Oxidation (M)]GNHLTNLR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,361641.59375
+P29391,M[Oxidation (M)]GNHLTNLR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,351755.5625
+P29391,M[Oxidation (M)]GNHLTNLR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,72950.1875
+P29391,M[Oxidation (M)]GNHLTNLR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P29391,M[Oxidation (M)]GNHLTNLR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,29643.328125
+P29391,M[Oxidation (M)]GNHLTNLR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,206168.3125
+P29391,M[Oxidation (M)]GNHLTNLR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,394553.46875
+Q9JLJ2,M[Oxidation (M)]GPLINAPHLER,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JLJ2,M[Oxidation (M)]GPLINAPHLER,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,139010.796875
+Q9JLJ2,M[Oxidation (M)]GPLINAPHLER,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9JLJ2,M[Oxidation (M)]GPLINAPHLER,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,50923.12109375
+Q9JLJ2,M[Oxidation (M)]GPLINAPHLER,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,4908.45263671875
+Q9JLJ2,M[Oxidation (M)]GPLINAPHLER,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,127041.3125
+O70310,M[Oxidation (M)]TSLPAER,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,606147.8125
+O70310,M[Oxidation (M)]TSLPAER,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,310752.15625
+O70310,M[Oxidation (M)]TSLPAER,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+O70310,M[Oxidation (M)]TSLPAER,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,214719.90625
+O70310,M[Oxidation (M)]TSLPAER,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,265398.875
+O70310,M[Oxidation (M)]TSLPAER,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,136804.03125
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,4328.2177734375
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,52363.78125
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,2152.72241210938
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,16278.06640625
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,24673.55859375
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,12042.2353515625
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,12300.134765625
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,6978.650390625
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,26848.111328125
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,13184.9580078125
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,22305.69921875
+Q7TPV4,NAASQQDAVTEGAMPAATGK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,21246.12109375
+E9Q9K5,NFSASSIAK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+E9Q9K5,NFSASSIAK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,154724.65625
+E9Q9K5,NFSASSIAK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+E9Q9K5,NFSASSIAK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,162455.203125
+E9Q9K5,NFSASSIAK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+E9Q9K5,NFSASSIAK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,75352.640625
+E9Q9K5,NFSASSIAK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+E9Q9K5,NFSASSIAK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,3534125.75
+E9Q9K5,NFSASSIAK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+E9Q9K5,NFSASSIAK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,368185.6875
+E9Q9K5,NFSASSIAK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+E9Q9K5,NFSASSIAK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,185724.71875
+P05132,NGVNDIK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P05132,NGVNDIK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,125954.3359375
+P05132,NGVNDIK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P05132,NGVNDIK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,77313.2265625
+P05132,NGVNDIK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05132,NGVNDIK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,56639.6171875
+P05132,NGVNDIK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05132,NGVNDIK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,43309.171875
+P05132,NGVNDIK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P05132,NGVNDIK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,207554.84375
+P05132,NGVNDIK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P05132,NGVNDIK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,325164.90625
+Q7TPV4,NLLPVLAQHVAGPSRPR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,116101.4765625
+Q7TPV4,NLLPVLAQHVAGPSRPR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,44777.5703125
+Q7TPV4,NLLPVLAQHVAGPSRPR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,61284.95703125
+Q7TPV4,NLLPVLAQHVAGPSRPR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,38815.33203125
+Q7TPV4,NLLPVLAQHVAGPSRPR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,54192.6171875
+Q7TPV4,NLLPVLAQHVAGPSRPR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,85260.421875
+P05132,NLLQVDLTK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P05132,NLLQVDLTK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P05132,NLLQVDLTK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P05132,NLLQVDLTK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P05132,NLLQVDLTK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05132,NLLQVDLTK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05132,NLLQVDLTK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05132,NLLQVDLTK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05132,NLLQVDLTK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,368628.875
+P05132,NLLQVDLTK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P05132,NLLQVDLTK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,585821.875
+P05132,NLLQVDLTK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P62317,NNTQVLINC[Carbamidomethyl (C)]R,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,76252.0234375
+P62317,NNTQVLINC[Carbamidomethyl (C)]R,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,141253.984375
+P62317,NNTQVLINC[Carbamidomethyl (C)]R,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,2274962.5
+P62317,NNTQVLINC[Carbamidomethyl (C)]R,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,246535.109375
+P62317,NNTQVLINC[Carbamidomethyl (C)]R,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,63331.4765625
+P62317,NNTQVLINC[Carbamidomethyl (C)]R,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,437410.28125
+P62317,NPLIAGK,1,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P62317,NPLIAGK,1,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,193031.0625
+P62317,NPLIAGK,1,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P62317,NPLIAGK,1,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,193515.40625
+P62317,NPLIAGK,1,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P62317,NPLIAGK,1,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,53915
+P62317,NPLIAGK,1,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P62317,NPLIAGK,1,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,63923.109375
+P62317,NPLIAGK,1,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P62317,NPLIAGK,1,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,75788.6875
+P62317,NPLIAGK,1,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P62317,NPLIAGK,1,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,182040.796875
+P62317,NPLIAGK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,3436.666015625
+P62317,NPLIAGK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,95697.40625
+P62317,NPLIAGK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,732.488708496094
+P62317,NPLIAGK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,55523.02734375
+P62317,NPLIAGK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,54049.64453125
+P62317,NPLIAGK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,27317.001953125
+P62317,NPLIAGK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,44354.8125
+P62317,NPLIAGK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,20709.62890625
+P62317,NPLIAGK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,13320.666015625
+P62317,NPLIAGK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,22366.55859375
+P62317,NPLIAGK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,24350.00390625
+P62317,NPLIAGK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,37043.234375
+Q9JJG0,NPPVFAQK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1594698.25
+Q9JJG0,NPPVFAQK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,967641.0625
+Q9JJG0,NPPVFAQK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,92113.0703125
+Q9JJG0,NPPVFAQK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,392286.6875
+Q9JJG0,NPPVFAQK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,777148.0625
+Q9JJG0,NPPVFAQK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,157011.421875
+Q9JJG0,NPPVFAQK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,768851.4375
+Q9JJG0,NPPVFAQK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,158827.9375
+Q9JJG0,NPPVFAQK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,488702.15625
+Q9JJG0,NPPVFAQK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,87353.609375
+Q9JJG0,NPPVFAQK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,659955.625
+Q9JJG0,NPPVFAQK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,397318.4375
+Q3TIV5,PVVAAQK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q3TIV5,PVVAAQK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,31150.326171875
+Q3TIV5,PVVAAQK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q3TIV5,PVVAAQK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,2485.36376953125
+Q3TIV5,PVVAAQK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q3TIV5,PVVAAQK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q3TIV5,PVVAAQK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q3TIV5,PVVAAQK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q3TIV5,PVVAAQK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q3TIV5,PVVAAQK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q3TIV5,PVVAAQK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q3TIV5,PVVAAQK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9D0M3,RGFQVYK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,150800.828125
+Q9D0M3,RGFQVYK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1959563.625
+Q9D0M3,RGFQVYK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,129325.8671875
+Q9D0M3,RGFQVYK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,2039748.75
+Q9D0M3,RGFQVYK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1404064.75
+Q9D0M3,RGFQVYK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1734496.625
+Q9D0M3,RGFQVYK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,620270.625
+Q9D0M3,RGFQVYK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,4423607.5
+Q9D0M3,RGFQVYK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,172534.21875
+Q9D0M3,RGFQVYK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,563790.375
+Q9D0M3,RGFQVYK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,336970.125
+Q9D0M3,RGFQVYK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,2305297.5
+P05132,RILQAVNFPFLVK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P05132,RILQAVNFPFLVK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P05132,RILQAVNFPFLVK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P05132,RILQAVNFPFLVK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P05132,RILQAVNFPFLVK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05132,RILQAVNFPFLVK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05132,RILQAVNFPFLVK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05132,RILQAVNFPFLVK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P05132,RILQAVNFPFLVK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P05132,RILQAVNFPFLVK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P05132,RILQAVNFPFLVK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,66466.7421875
+P05132,RILQAVNFPFLVK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,40031.03515625
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,307681.1875
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,130898.2734375
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,151829.65625
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,151334.734375
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,259109.3125
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,77672.7265625
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,245642.09375
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,138337.453125
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,114969.671875
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,183143.546875
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,245064.765625
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,108575.4375
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,38465.43359375
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,18731.7421875
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CQX8,RKPMSQEEM[Oxidation (M)]EFIQR,4,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,40890.53515625
+O08677,RPPGFSPFR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,2101656
+O08677,RPPGFSPFR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1477698.25
+O08677,RPPGFSPFR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,2021333.25
+O08677,RPPGFSPFR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1372551.75
+O08677,RPPGFSPFR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,937680.25
+O08677,RPPGFSPFR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1187532.625
+Q8C5H8,RQGNLTLPLNK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,33755.984375
+Q8C5H8,RQGNLTLPLNK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,64159.6796875
+Q8C5H8,RQGNLTLPLNK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q8C5H8,RQGNLTLPLNK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q8C5H8,RQGNLTLPLNK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,20245.3359375
+Q8C5H8,RQGNLTLPLNK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,22148.33984375
+Q8C5H8,RQGNLTLPLNK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,10698.9833984375
+Q8C5H8,RQGNLTLPLNK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,41328.4140625
+Q8C5H8,RQGNLTLPLNK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q8C5H8,RQGNLTLPLNK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q8C5H8,RQGNLTLPLNK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,14356.1064453125
+Q8C5H8,RQGNLTLPLNK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,41685.72265625
+O70310,RVAPVLIR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,42877.94921875
+O70310,RVAPVLIR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,35237.64453125
+O70310,RVAPVLIR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,35265.56640625
+O70310,RVAPVLIR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,16904.4296875
+O70310,RVAPVLIR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,35135.2578125
+O70310,RVAPVLIR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,30144.896484375
+Q3TIV5,SALGPNVTK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,15164.986328125
+Q3TIV5,SALGPNVTK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,158472
+Q3TIV5,SALGPNVTK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,9337.63671875
+Q3TIV5,SALGPNVTK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,39172.9609375
+Q3TIV5,SALGPNVTK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,77023.796875
+Q3TIV5,SALGPNVTK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,50429.734375
+Q3TIV5,SALGPNVTK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,31536.96484375
+Q3TIV5,SALGPNVTK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,105025.5546875
+Q3TIV5,SALGPNVTK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,19620.3359375
+Q3TIV5,SALGPNVTK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,65600.140625
+Q3TIV5,SALGPNVTK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,27906.81640625
+Q3TIV5,SALGPNVTK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,55803.91015625
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,405348.5625
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,447779.46875
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,136351.140625
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,309135.71875
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,323667.0625
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1002194.25
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,112515.078125
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1112056.75
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,220337.0625
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,426527.78125
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,236641.46875
+P24668,SC[Carbamidomethyl (C)]DLVGEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,836995.25
+Q8C5H8,SEASGPQLLPVR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,78254.1171875
+Q8C5H8,SEASGPQLLPVR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,125839.0625
+Q8C5H8,SEASGPQLLPVR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,184951.65625
+Q8C5H8,SEASGPQLLPVR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,145820.171875
+Q8C5H8,SEASGPQLLPVR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,134132.40625
+Q8C5H8,SEASGPQLLPVR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,166793.671875
+Q9JI75,SFNGSLK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,454236.25
+Q9JI75,SFNGSLK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1399358
+Q9JI75,SFNGSLK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,264131.0625
+Q9JI75,SFNGSLK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,931146.625
+Q9JI75,SFNGSLK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,610956.375
+Q9JI75,SFNGSLK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,357393.6875
+Q9JI75,SFNGSLK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,532665.4375
+Q9JI75,SFNGSLK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,266702.53125
+Q9JI75,SFNGSLK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,520014.78125
+Q9JI75,SFNGSLK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,470072.25
+Q9JI75,SFNGSLK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,540939.8125
+Q9JI75,SFNGSLK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,736657.75
+O08677,SGNQYMLHR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,2927040
+O08677,SGNQYMLHR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,3292088
+O08677,SGNQYMLHR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,2193241
+O08677,SGNQYMLHR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,3014338.5
+O08677,SGNQYMLHR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,2539151.25
+O08677,SGNQYMLHR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1236812.75
+P46638;P62492,SIQVDGK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1217153
+P46638;P62492,SIQVDGK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,706039.3125
+P46638;P62492,SIQVDGK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1216642.5
+P46638;P62492,SIQVDGK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,412592.40625
+P46638;P62492,SIQVDGK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,583767.5
+P46638;P62492,SIQVDGK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,217352.890625
+P46638;P62492,SIQVDGK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,741122.4375
+P46638;P62492,SIQVDGK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,216105.859375
+P46638;P62492,SIQVDGK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,778067.0625
+P46638;P62492,SIQVDGK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,349063.875
+P46638;P62492,SIQVDGK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1847819.25
+P46638;P62492,SIQVDGK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,466168.53125
+Q6PE15,SLGHAFIR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,287252.875
+Q6PE15,SLGHAFIR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,186791.84375
+Q6PE15,SLGHAFIR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,787576
+Q6PE15,SLGHAFIR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,724455.625
+Q6PE15,SLGHAFIR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,144288.75
+Q6PE15,SLGHAFIR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,243594.078125
+Q9JLJ2,STGTFVVSQPLNYR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1246060.5
+Q9JLJ2,STGTFVVSQPLNYR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1075489.375
+Q9JLJ2,STGTFVVSQPLNYR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9JLJ2,STGTFVVSQPLNYR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9JLJ2,STGTFVVSQPLNYR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1509601.25
+Q9JLJ2,STGTFVVSQPLNYR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,674799.125
+P46638;P62492,STIGVEFATR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,741661.125
+P46638;P62492,STIGVEFATR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1210293.25
+P46638;P62492,STIGVEFATR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,506215.59375
+P46638;P62492,STIGVEFATR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,607439.125
+P46638;P62492,STIGVEFATR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,109803.34375
+P46638;P62492,STIGVEFATR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,1310740.375
+P46638;P62492,STIGVEFATR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,6153.4775390625
+P46638;P62492,STIGVEFATR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,5193.9716796875
+P46638;P62492,STIGVEFATR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,6221.26953125
+P46638;P62492,STIGVEFATR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,4256.95849609375
+P46638;P62492,STIGVEFATR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,10164.083984375
+P46638;P62492,STIGVEFATR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,6246.60888671875
+O08677,TDGSPTFYSFK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,140814.078125
+O08677,TDGSPTFYSFK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1729807.125
+O08677,TDGSPTFYSFK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,234492.5
+O08677,TDGSPTFYSFK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,2509058
+O08677,TDGSPTFYSFK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1566056
+O08677,TDGSPTFYSFK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,366486.875
+O08677,TDGSPTFYSFK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,1379136
+O08677,TDGSPTFYSFK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,299472.21875
+O08677,TDGSPTFYSFK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,1929409
+O08677,TDGSPTFYSFK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,973266.75
+O08677,TDGSPTFYSFK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,730630
+O08677,TDGSPTFYSFK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,483799.3125
+P05132,TLGTGSFGR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,776610.625
+P05132,TLGTGSFGR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,716747.5
+P05132,TLGTGSFGR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1002169.25
+P05132,TLGTGSFGR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,711300.0625
+P05132,TLGTGSFGR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,509155.71875
+P05132,TLGTGSFGR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,970537.6875
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,197745.09375
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,310638.375
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q6P1B1,TLSLDEVYLIDSGAQYK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,346795.1875
+Q6P1B1,TMHFGTPTAYEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,22334.599609375
+Q6P1B1,TMHFGTPTAYEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,35313.73046875
+Q6P1B1,TMHFGTPTAYEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,3767.65185546875
+Q6P1B1,TMHFGTPTAYEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,49217.01953125
+Q6P1B1,TMHFGTPTAYEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,49279.640625
+Q6P1B1,TMHFGTPTAYEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,23507.583984375
+Q6P1B1,TMHFGTPTAYEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,32630.4765625
+Q6P1B1,TMHFGTPTAYEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,21090.548828125
+Q6P1B1,TMHFGTPTAYEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6P1B1,TMHFGTPTAYEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q6P1B1,TMHFGTPTAYEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,26989.703125
+Q6P1B1,TMHFGTPTAYEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,44629.33203125
+P29391,TQEAMEAALAMEK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,52052.03515625
+P29391,TQEAMEAALAMEK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,470776.375
+P29391,TQEAMEAALAMEK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,35619.6875
+P29391,TQEAMEAALAMEK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,61703.65625
+P29391,TQEAMEAALAMEK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,61530.55078125
+P29391,TQEAMEAALAMEK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,291366.0625
+P29391,TQEAMEAALAMEK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,34031.6875
+P29391,TQEAMEAALAMEK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,36121.1953125
+P29391,TQEAMEAALAMEK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,44881.13671875
+P29391,TQEAMEAALAMEK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,77337.40625
+P29391,TQEAMEAALAMEK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,56366.125
+P29391,TQEAMEAALAMEK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,443518.90625
+P29391,VAGPQPAQTGAPQGSLGEYLFER,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,180941.640625
+P29391,VAGPQPAQTGAPQGSLGEYLFER,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P29391,VAGPQPAQTGAPQGSLGEYLFER,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P29391,VAGPQPAQTGAPQGSLGEYLFER,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P29391,VAGPQPAQTGAPQGSLGEYLFER,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,133655.25
+P29391,VAGPQPAQTGAPQGSLGEYLFER,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,224734.375
+Q3UHD6,VALPDGTTVTVR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,109034.4375
+Q3UHD6,VALPDGTTVTVR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1609837.75
+Q3UHD6,VALPDGTTVTVR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,83536.46875
+Q3UHD6,VALPDGTTVTVR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,218910.234375
+Q3UHD6,VALPDGTTVTVR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,2063712.125
+Q3UHD6,VALPDGTTVTVR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,157402.078125
+Q9JI75,VAVEELSK,1,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JI75,VAVEELSK,1,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JI75,VAVEELSK,1,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9JI75,VAVEELSK,1,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,121048.484375
+Q9JI75,VAVEELSK,1,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9JI75,VAVEELSK,1,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9JI75,VAVEELSK,1,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9JI75,VAVEELSK,1,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,30009.80859375
+Q9JI75,VAVEELSK,1,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9JI75,VAVEELSK,1,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,45450.54296875
+Q9JI75,VAVEELSK,1,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9JI75,VAVEELSK,1,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,153870.640625
+Q9JI75,VAVEELSK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JI75,VAVEELSK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9JI75,VAVEELSK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9JI75,VAVEELSK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9JI75,VAVEELSK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,544062.75
+Q9JI75,VAVEELSK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9JI75,VAVEELSK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,332935.3125
+Q9JI75,VAVEELSK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9JI75,VAVEELSK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,93189.4375
+Q9JI75,VAVEELSK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9JI75,VAVEELSK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,536202.9375
+Q9JI75,VAVEELSK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P05132,VEAPFIPK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,87193.953125
+P05132,VEAPFIPK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,867277.875
+P05132,VEAPFIPK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,25137.935546875
+P05132,VEAPFIPK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,547557.75
+P05132,VEAPFIPK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,571730.875
+P05132,VEAPFIPK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,252345.828125
+P05132,VEAPFIPK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,371084.75
+P05132,VEAPFIPK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,265583.71875
+P05132,VEAPFIPK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,222864.96875
+P05132,VEAPFIPK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,398641.875
+P05132,VEAPFIPK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,301546.375
+P05132,VEAPFIPK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,639790.5
+Q80YV4,VIQATGGGAYK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,42986.7421875
+Q80YV4,VIQATGGGAYK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,604901.1875
+Q80YV4,VIQATGGGAYK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,44249.1875
+Q80YV4,VIQATGGGAYK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,257912.359375
+Q80YV4,VIQATGGGAYK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,122929.484375
+Q80YV4,VIQATGGGAYK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,463107.5625
+Q80YV4,VIQATGGGAYK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,92175.71875
+Q80YV4,VIQATGGGAYK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,327208.6875
+Q80YV4,VIQATGGGAYK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,22519.1796875
+Q80YV4,VIQATGGGAYK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,117252.390625
+Q80YV4,VIQATGGGAYK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,53689.15625
+Q80YV4,VIQATGGGAYK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,436165
+Q9JI75,VMLASWAQR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,279305.875
+Q9JI75,VMLASWAQR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,169770.453125
+Q9JI75,VMLASWAQR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,291449.40625
+Q9JI75,VMLASWAQR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,156840.875
+Q9JI75,VMLASWAQR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,68929.4375
+Q9JI75,VMLASWAQR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,305996.0625
+E9Q6P5,VMLTNIQNR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,154859.8125
+E9Q6P5,VMLTNIQNR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,37441.359375
+E9Q6P5,VMLTNIQNR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,67197.3125
+E9Q6P5,VMLTNIQNR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,31351.541015625
+E9Q6P5,VMLTNIQNR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+E9Q6P5,VMLTNIQNR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,82252.28125
+Q9JI75,VM[Oxidation (M)]LASWAQR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,43983.1953125
+Q9JI75,VM[Oxidation (M)]LASWAQR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,47837.01171875
+Q9JI75,VM[Oxidation (M)]LASWAQR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,50941.58203125
+Q9JI75,VM[Oxidation (M)]LASWAQR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,90905.2109375
+Q9JI75,VM[Oxidation (M)]LASWAQR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,91029.96875
+Q9JI75,VM[Oxidation (M)]LASWAQR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,32142.4453125
+Q99KB8,VTHLSTLQVGSLSVK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q99KB8,VTHLSTLQVGSLSVK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q99KB8,VTHLSTLQVGSLSVK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q99KB8,VTHLSTLQVGSLSVK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q99KB8,VTHLSTLQVGSLSVK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,269630
+Q99KB8,VTHLSTLQVGSLSVK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q99KB8,VTHLSTLQVGSLSVK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,250923
+Q99KB8,VTHLSTLQVGSLSVK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q99KB8,VTHLSTLQVGSLSVK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,121370.5703125
+Q99KB8,VTHLSTLQVGSLSVK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q99KB8,VTHLSTLQVGSLSVK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,93265.6875
+Q99KB8,VTHLSTLQVGSLSVK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P46638;P62492,VVLIGDSGVGK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P46638;P62492,VVLIGDSGVGK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P46638;P62492,VVLIGDSGVGK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P46638;P62492,VVLIGDSGVGK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P46638;P62492,VVLIGDSGVGK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,1023233.4375
+P46638;P62492,VVLIGDSGVGK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P46638;P62492,VVLIGDSGVGK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,729240.25
+P46638;P62492,VVLIGDSGVGK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P46638;P62492,VVLIGDSGVGK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,456794.65625
+P46638;P62492,VVLIGDSGVGK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P46638;P62492,VVLIGDSGVGK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,487371.09375
+P46638;P62492,VVLIGDSGVGK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CQX8,VVQVVKPHAPLIK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9CQX8,VVQVVKPHAPLIK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,592818.6875
+Q9CQX8,VVQVVKPHAPLIK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9CQX8,VVQVVKPHAPLIK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,411880.625
+Q9CQX8,VVQVVKPHAPLIK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CQX8,VVQVVKPHAPLIK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,218834.40625
+Q9CQX8,VVQVVKPHAPLIK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CQX8,VVQVVKPHAPLIK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,213089.546875
+Q9CQX8,VVQVVKPHAPLIK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9CQX8,VVQVVKPHAPLIK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,240176.921875
+Q9CQX8,VVQVVKPHAPLIK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CQX8,VVQVVKPHAPLIK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,254258.421875
+Q9CQX8,VVQVVKPHAPLIK,4,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9CQX8,VVQVVKPHAPLIK,4,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,203908.109375
+Q9CQX8,VVQVVKPHAPLIK,4,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9CQX8,VVQVVKPHAPLIK,4,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,144302.984375
+Q9CQX8,VVQVVKPHAPLIK,4,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CQX8,VVQVVKPHAPLIK,4,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,22203.171875
+Q9CQX8,VVQVVKPHAPLIK,4,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CQX8,VVQVVKPHAPLIK,4,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,85357.1484375
+Q9CQX8,VVQVVKPHAPLIK,4,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9CQX8,VVQVVKPHAPLIK,4,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,68718.125
+Q9CQX8,VVQVVKPHAPLIK,4,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CQX8,VVQVVKPHAPLIK,4,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,150485.21875
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,282584.09375
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,202581.125
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,109455.65625
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,63711.328125
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,77537.359375
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,198125.96875
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,23296.34765625
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,202989.359375
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1454.11975097656
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,158747.390625
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,142461.421875
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,68646.71875
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,85151.90625
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,69908.0390625
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,25779.2421875
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,100849.5546875
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,44823.65625
+Q99KB8,VYC[Carbamidomethyl (C)]GHEYTVNNLK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,164932.984375
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,689332.5
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q8C5H8,WADAVIAAGGDGTMLLAASK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,701407
+Q9CWK8,WEDAQITLLK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+Q9CWK8,WEDAQITLLK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,300869.6875
+Q9CWK8,WEDAQITLLK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+Q9CWK8,WEDAQITLLK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,205683.9375
+Q9CWK8,WEDAQITLLK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CWK8,WEDAQITLLK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q9CWK8,WEDAQITLLK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CWK8,WEDAQITLLK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q9CWK8,WEDAQITLLK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+Q9CWK8,WEDAQITLLK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,185986.5625
+Q9CWK8,WEDAQITLLK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q9CWK8,WEDAQITLLK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+Q3UHD6,WPFSLSEQQLDAR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,165416.671875
+Q3UHD6,WPFSLSEQQLDAR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,71564.4609375
+Q3UHD6,WPFSLSEQQLDAR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+Q3UHD6,WPFSLSEQQLDAR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+Q3UHD6,WPFSLSEQQLDAR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,37681.1796875
+Q3UHD6,WPFSLSEQQLDAR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,107678.875
+P05480,WTAPEAALYGR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,177485.53125
+P05480,WTAPEAALYGR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,62486.5859375
+P05480,WTAPEAALYGR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P05480,WTAPEAALYGR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,52414.75
+P05480,WTAPEAALYGR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,67309.7109375
+P05480,WTAPEAALYGR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,159256.875
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,82064.6875
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,225577.375
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,48451.109375
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,96999.140625
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,100436.640625
+P63242,YDC[Carbamidomethyl (C)]GEEILITVLSAMTEEAAVAIK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,170354.875
+P62835,YDPTIEDSYRK,2,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,8638.3525390625
+P62835,YDPTIEDSYRK,2,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,912103.5
+P62835,YDPTIEDSYRK,2,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,1487.27917480469
+P62835,YDPTIEDSYRK,2,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,462999.28125
+P62835,YDPTIEDSYRK,2,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,332807.65625
+P62835,YDPTIEDSYRK,2,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,156460.453125
+P62835,YDPTIEDSYRK,2,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,327521.90625
+P62835,YDPTIEDSYRK,2,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,169940.546875
+P62835,YDPTIEDSYRK,2,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,231917.890625
+P62835,YDPTIEDSYRK,2,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,488149.1875
+P62835,YDPTIEDSYRK,2,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,270334.75
+P62835,YDPTIEDSYRK,2,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,579692.75
+P62835,YDPTIEDSYRK,3,,,H,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,
+P62835,YDPTIEDSYRK,3,,,L,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,550181.9375
+P62835,YDPTIEDSYRK,3,,,H,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,
+P62835,YDPTIEDSYRK,3,,,L,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,286471.34375
+P62835,YDPTIEDSYRK,3,,,H,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,
+P62835,YDPTIEDSYRK,3,,,L,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,86393.5625
+P62835,YDPTIEDSYRK,3,,,H,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,
+P62835,YDPTIEDSYRK,3,,,L,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,104308.1328125
+P62835,YDPTIEDSYRK,3,,,H,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,
+P62835,YDPTIEDSYRK,3,,,L,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,296818.75
+P62835,YDPTIEDSYRK,3,,,H,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,
+P62835,YDPTIEDSYRK,3,,,L,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,307294.71875
+P62835,YDPTIEDSYR,2,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,1037895.5625
+P62835,YDPTIEDSYR,2,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,543506.1875
+P62835,YDPTIEDSYR,2,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,622732.4375
+P62835,YDPTIEDSYR,2,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,527747.375
+P62835,YDPTIEDSYR,2,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,715314.0625
+P62835,YDPTIEDSYR,2,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,901503.125
+Q8C5H8,YTHSFPEALRR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,15638.1025390625
+Q8C5H8,YTHSFPEALRR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,38313.015625
+Q8C5H8,YTHSFPEALRR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,26504.419921875
+Q8C5H8,YTHSFPEALRR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,36823.9921875
+Q8C5H8,YTHSFPEALRR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,37329.7109375
+Q8C5H8,YTHSFPEALRR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,21465.12109375
+Q3UHD6,[Acetyl (Protein N-term)]ADEDGEGIHPSAPHR,3,,,,0d,0d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_1,1,80965.90625
+Q3UHD6,[Acetyl (Protein N-term)]ADEDGEGIHPSAPHR,3,,,,0d,0d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_0d_2,1,46184.140625
+Q3UHD6,[Acetyl (Protein N-term)]ADEDGEGIHPSAPHR,3,,,,32d,32d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_1,1,66312.28125
+Q3UHD6,[Acetyl (Protein N-term)]ADEDGEGIHPSAPHR,3,,,,32d,32d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_32d_2,1,55906.8203125
+Q3UHD6,[Acetyl (Protein N-term)]ADEDGEGIHPSAPHR,3,,,,8d,8d_1,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_1,1,27844.578125
+Q3UHD6,[Acetyl (Protein N-term)]ADEDGEGIHPSAPHR,3,,,,8d,8d_2,20210805_BoxCarmax1st_wideMS1_JM_pSIL_pro_heart_8d_2,1,88105.953125

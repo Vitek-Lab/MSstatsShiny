@@ -132,6 +132,13 @@ create_sample_dataset_descriptions <- function(ns) {
         a("Picotti, P. et al. Full dynamic range proteome analysis of S. cerevisiae by targeted proteomics. Cell (2009), 138, 795-806.",
           href = "http://www.cell.com/cell/fulltext/S0092-8674(09)00715-6",
           target="_blank"))
+    )),
+    shinyjs::hidden(div(
+      id = ns(NAMESPACE_LOADPAGE$sample_protein_turnover_dia_description_panel),
+      p("The sample dataset for protein turnover is a subset of the heart tissue data from the publication ",
+        a("Li, W. et al. Turnover atlas of proteome and phosphoproteome across mouse tissues and brain regions. Cell 188.8 (2025): 2267-2287.",
+          href = "https://doi.org/10.1016/j.cell.2025.02.021",
+          target = "_blank"))
     ))
   )
 }
@@ -186,7 +193,7 @@ create_label_free_type_selection <- function(ns) {
                  label = h4("Type of Label-Free type", class = "icon-wrapper",
                              icon("question-circle", lib = "font-awesome"),
                              div("Choose the spectral processing tool used to process your data", class = "icon-tooltip")),
-                 choices = c("DDA" = "DDA", "DIA" ="DIA", "SRM/PRM" ="SRM_PRM"),
+                 choices = LOADPAGE_LABEL_FREE_TYPE_CHOICES,
                  selected = character(0)
     )
   ))

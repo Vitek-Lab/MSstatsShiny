@@ -91,6 +91,7 @@ NAMESPACE_LOADPAGE = list(
   sample_dda_description_panel = "sample_dda_description_panel",
   sample_dia_description_panel = "sample_dia_description_panel",
   sample_srm_prm_description_panel = "sample_srm_prm_description_panel",
+  sample_protein_turnover_dia_description_panel = "sample_protein_turnover_dia_description_panel",
   label_free_type_selection_panel = "label_free_type_selection_panel",
   standard_quant_upload_panel = "standard_quant_upload_panel",
   standard_annot_upload_panel = "standard_annot_upload_panel",
@@ -136,6 +137,9 @@ LOADPAGE_FILETYPE_CHOICES = c("Example dataset" = "sample",
                               "SpectroMine" = "spmin", "FragPipe" = "phil", "DIANN"="diann",
                               "Metamorpheus" = "meta")
 
+# Label-free-type sub-radio button options
+LOADPAGE_LABEL_FREE_TYPE_CHOICES = c("DDA" = "DDA", "DIA" = "DIA", "SRM/PRM" = "SRM_PRM")
+
 # File-type choices under the metabolomics template: the MZmine converter or a
 # pre-formatted MSstats table. Kept as a constant so the restrict observer and
 # its test share one source of truth.
@@ -143,8 +147,9 @@ LOADPAGE_METABOLOMICS_FILETYPE_CHOICES = c("MZmine" = "mzmine",
                                            "MSstats Format" = "msstats")
 
 # Filetype choices for protein turnover template
-# Currently only MSstats, Spectronaut and DIANN are supported
-LOADPAGE_TURNOVER_FILETYPE_CHOICES = c("MSstats Format" = "msstats",
+# Currently only Example dataset, MSstats, Spectronaut and DIANN file types are supported
+LOADPAGE_TURNOVER_FILETYPE_CHOICES = c("Example dataset" = "sample",
+                                       "MSstats Format" = "msstats",
                                        "Spectronaut" = "spec",
                                        "DIANN" = "diann")
 
