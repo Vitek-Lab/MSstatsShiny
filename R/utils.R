@@ -1184,7 +1184,8 @@ library(MSstatsPTM)\n", sep = "")
     else if(input$BIO != "PTM" &&  input$DDA_DIA =='LType' && input$LabelFreeType == "DIA"){
       is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
       if (is_turnover) {
-        codes = paste(codes, "data = data.table::fread(\"turnover_dataset.csv\")\n", sep = "")
+        codes = paste(codes, "data = data.table::fread(system.file(\"extdata/turnover_dataset.csv\",
+                                               package = \"MSstatsShiny\"))\n", sep = "")
       } else {
         codes = paste(codes, "data = data.table::fread(\"dataset.csv\")\n", sep = "")
       }

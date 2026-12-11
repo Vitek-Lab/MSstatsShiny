@@ -544,6 +544,7 @@ test_that("sample file for turnover template returns expected value", {
 
   output <- getData(mock_input, function() TEMPLATES$protein_turnover)
   expect_true(all(c("H", "L") %in% output$IsotopeLabelType))
+  expect_true(anyNA(output$IsotopeLabelType))
 })
 
 test_that("sample DIA file under default or no template loads the yeast dataset", {
