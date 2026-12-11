@@ -295,7 +295,7 @@ getFileExtension <- function(filename) {
 }
 
 #' @importFrom arrow read_parquet
-getData <- function(input) {
+getData <- function(input, app_template = NULL) {
   show_modal_spinner()
   ev_maxq = getEvidence(input)
   pg_maxq = getProteinGroups(input)
@@ -353,8 +353,14 @@ getData <- function(input) {
       mydata = MSstats::DDARawData
     }
     else if(input$BIO != "PTM" && input$DDA_DIA =='LType' && input$LabelFreeType == "DIA"){
-      mydata = data.table::fread(system.file("extdata/dataset.csv",
-                                             package = "MSstatsShiny"))
+      is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
+      if (is_turnover) {
+        mydata = data.table::fread(system.file("extdata/turnover_dataset.csv",
+                                               package = "MSstatsShiny"))
+      } else {
+        mydata = data.table::fread(system.file("extdata/dataset.csv",
+                                               package = "MSstatsShiny"))
+      }
     }
     else if(input$BIO != "PTM" && input$DDA_DIA == "TMT"){
       mydata = PDtoMSstatsTMTFormat(
@@ -1158,7 +1164,7 @@ rename_protein_column_for_display <- function(data, app_template) {
   d
 }
 
-getDataCode <- function(input) {
+getDataCode <- function(input, app_template = NULL) {
   codes = ""
   codes = paste(codes, "\n# Load Packages
 library(MSstats)
@@ -1176,7 +1182,13 @@ library(MSstatsPTM)\n", sep = "")
       codes = paste(codes, "data = DDARawData\n", sep = "")
     }
     else if(input$BIO != "PTM" &&  input$DDA_DIA =='LType' && input$LabelFreeType == "DIA"){
-      codes = paste(codes, "data = data.table::fread(\"dataset.csv\")\n", sep = "")
+      is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
+      if (is_turnover) {
+        codes = paste(codes, "data = data.table::fread(system.file(\"extdata/turnover_dataset.csv\",
+                                               package = \"MSstatsShiny\"))\n", sep = "")
+      } else {
+        codes = paste(codes, "data = data.table::fread(\"dataset.csv\")\n", sep = "")
+      }
     }
     else if(input$BIO != "PTM" &&  input$DDA_DIA == "TMT"){
       codes = paste(codes, "data = PDtoMSstatsTMTFormat(input = MSstatsTMT::raw.pd,
