@@ -74,6 +74,19 @@ test_that("LOADPAGE_METABOLOMICS_FILETYPE_CHOICES offers MZmine and MSstats Form
                     LOADPAGE_METABOLOMICS_FILETYPE_CHOICES))
 })
 
+test_that("LOADPAGE_TURNOVER_FILETYPE_CHOICES offers Example, MSstats, Spectronaut, DIANN", {
+  expect_equal(LOADPAGE_TURNOVER_FILETYPE_CHOICES,
+               c("Example dataset" = "sample",
+                 "MSstats Format" = "msstats",
+                 "Spectronaut" = "spec",
+                 "DIANN" = "diann"))
+})
+
+test_that("LOADPAGE_LABEL_FREE_TYPE_CHOICES has DDA, DIA and SRM/PRM", {
+  expect_equal(names(LOADPAGE_LABEL_FREE_TYPE_CHOICES),
+               c("DDA", "DIA", "SRM/PRM"))
+})
+
 test_that("loadpage_show_diann_mbr requires both q_val and diann", {
   expect_true(MSstatsShiny:::loadpage_show_diann_mbr(TRUE, "diann"))
 
@@ -512,6 +525,7 @@ test_that("NAMESPACE_LOADPAGE — Phase 2 container IDs match their UI div IDs",
   expect_equal(NAMESPACE_LOADPAGE$sample_dda_description_panel,     "sample_dda_description_panel")
   expect_equal(NAMESPACE_LOADPAGE$sample_dia_description_panel,     "sample_dia_description_panel")
   expect_equal(NAMESPACE_LOADPAGE$sample_srm_prm_description_panel, "sample_srm_prm_description_panel")
+  expect_equal(NAMESPACE_LOADPAGE$sample_protein_turnover_dia_description_panel, "sample_protein_turnover_dia_description_panel")
   expect_equal(NAMESPACE_LOADPAGE$label_free_type_selection_panel,  "label_free_type_selection_panel")
   # Converter uploads
   expect_equal(NAMESPACE_LOADPAGE$standard_quant_upload_panel,  "standard_quant_upload_panel")

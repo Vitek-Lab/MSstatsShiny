@@ -363,9 +363,31 @@ register_loadpage_visibility_observers <- function(input, output, session, app_t
         updateRadioButtons(session, NAMESPACE_LOADPAGE$filetype,
                            choices = LOADPAGE_METABOLOMICS_FILETYPE_CHOICES,
                            selected = "mzmine")
+      } else if (app_template() == TEMPLATES$protein_turnover) {
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$bio,
+                           choices = LOADPAGE_BIO_CHOICES["Protein"],
+                           selected = "Protein")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$dda_dia,
+                           choices = LOADPAGE_DDA_DIA_CHOICES["Label-Free"],
+                           selected = "LType")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$filetype,
+                           choices = LOADPAGE_TURNOVER_FILETYPE_CHOICES,
+                           selected = "sample")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$label_free_type,
+                           choices = LOADPAGE_LABEL_FREE_TYPE_CHOICES["DIA"],
+                           selected = "DIA")
       } else {
+        # restore all choices in case user switches from metabolomics or turnover
+        # to other
         updateRadioButtons(session, NAMESPACE_LOADPAGE$filetype,
                            choices = LOADPAGE_FILETYPE_CHOICES, selected = character(0))
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$bio,
+                           choices = LOADPAGE_BIO_CHOICES, selected = "Protein")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$dda_dia,
+                           choices = LOADPAGE_DDA_DIA_CHOICES, selected = "LType")
+        updateRadioButtons(session, NAMESPACE_LOADPAGE$label_free_type,
+                           choices = LOADPAGE_LABEL_FREE_TYPE_CHOICES,
+                           selected = character(0))
       }
     })
   }
@@ -438,9 +460,23 @@ register_loadpage_visibility_observers <- function(input, output, session, app_t
     )
   })
   observe({
+    is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
     shinyjs::toggle(
       NAMESPACE_LOADPAGE$sample_dia_description_panel,
-      condition = loadpage_show_sample_dataset_description(
+      condition = !is_turnover && loadpage_show_sample_dataset_description(
+        input[[NAMESPACE_LOADPAGE$filetype]],
+        input[[NAMESPACE_LOADPAGE$label_free_type]],
+        "DIA",
+        input[[NAMESPACE_LOADPAGE$bio]],
+        input[[NAMESPACE_LOADPAGE$dda_dia]]
+      )
+    )
+  })
+  observe({
+    is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
+    shinyjs::toggle(
+      NAMESPACE_LOADPAGE$sample_protein_turnover_dia_description_panel,
+      condition = is_turnover && loadpage_show_sample_dataset_description(
         input[[NAMESPACE_LOADPAGE$filetype]],
         input[[NAMESPACE_LOADPAGE$label_free_type]],
         "DIA",
@@ -717,7 +753,9 @@ register_loadpage_converter_ui <- function(input, output, session,
 
     ui_elements <- tagList()
 
-    if (!is_web_server) {
+    is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
+
+    if (!is_web_server && !is_turnover) {
       ui_elements <- tagList(ui_elements, create_spectronaut_mode_selector(session$ns, isTRUE(input$big_file_spec)))
 
       if (isTRUE(input$big_file_spec)) {
@@ -726,6 +764,11 @@ register_loadpage_converter_ui <- function(input, output, session,
         ui_elements <- tagList(ui_elements, create_spectronaut_standard_ui(session$ns))
       }
     } else {
+      # Turnover: mount the checkbox hidden and unchecked to clear a stale TRUE
+      if (!is_web_server) {
+        ui_elements <- tagList(ui_elements,
+                               shinyjs::hidden(create_spectronaut_mode_selector(session$ns, FALSE)))
+      }
       ui_elements <- tagList(ui_elements, create_spectronaut_standard_ui(session$ns))
     }
 
@@ -790,7 +833,9 @@ register_loadpage_converter_ui <- function(input, output, session,
 
     ui_elements <- tagList()
 
-    if (!is_web_server) {
+    is_turnover <- !is.null(app_template) && app_template() == TEMPLATES$protein_turnover
+
+    if (!is_web_server && !is_turnover) {
       ui_elements <- tagList(ui_elements, create_diann_mode_selector(session$ns, isTRUE(input$big_file_diann)))
 
       if (isTRUE(input$big_file_diann)) {
@@ -799,6 +844,11 @@ register_loadpage_converter_ui <- function(input, output, session,
         ui_elements <- tagList(ui_elements, create_diann_standard_ui(session$ns))
       }
     } else {
+      # Turnover: mount the checkbox hidden and unchecked to clear a stale TRUE
+      if (!is_web_server) {
+        ui_elements <- tagList(ui_elements,
+                               shinyjs::hidden(create_diann_mode_selector(session$ns, FALSE)))
+      }
       ui_elements <- tagList(ui_elements, create_diann_standard_ui(session$ns))
     }
 
