@@ -129,7 +129,7 @@ createFilterDropdowns <- function(ns) {
       selectInput(ns("statementTypes"),
                   label = NULL,  # Remove since we're handling it above
                   choices = list("All Types" = "all",
-                                 "Binding" = "Binding",
+                                 "Complex" = "Complex",
                                  "Inhibition" = "Inhibition", 
                                  "Activation" = "Activation",
                                  "Increase Amount" = "IncreaseAmount",
